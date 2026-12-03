@@ -1,0 +1,5 @@
+/custom-shell
+/src/*.o
+/tests/parser_tests
+/tests/builtin_tests
+/tests/execution_tests
